@@ -1,0 +1,26 @@
+.careers-page { background: var(--bg-primary); }
+.careers-hero { position: relative; padding: 140px 0 80px; background: var(--bg-secondary); overflow: hidden; }
+.careers-hero-bg { position: absolute; inset: 0; background-image: linear-gradient(var(--border-color) 1px, transparent 1px), linear-gradient(90deg, var(--border-color) 1px, transparent 1px); background-size: 50px 50px; opacity: 0.5; }
+.careers-hero-content { position: relative; z-index: 1; max-width: 700px; display: flex; flex-direction: column; gap: 24px; }
+.careers-hero-content h1 { font-size: clamp(3rem, 6vw, 5rem); font-weight: 900; line-height: 1.05; }
+.careers-hero-content p { font-size: 1.05rem; color: var(--text-secondary); line-height: 1.7; }
+.careers-hero-actions { display: flex; gap: 12px; flex-wrap: wrap; }
+
+.perks-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+.perk-card { padding: 28px; display: flex; flex-direction: column; gap: 12px; }
+.perk-icon { font-size: 2rem; width: 52px; height: 52px; display: flex; align-items: center; justify-content: center; background: var(--gradient-card); border: 1px solid var(--border-color); border-radius: 14px; }
+.perk-card h4 { font-family: 'Garamond', 'EB Garamond', Georgia, serif; font-size: 1rem; font-weight: 700; color: var(--text-primary); margin: 0; }
+.perk-card p { font-size: 0.85rem; color: var(--text-secondary); line-height: 1.6; margin: 0; }
+
+.careers-openings { background: var(--bg-secondary); }
+.openings-list { display: flex; flex-direction: column; gap: 10px; }
+.opening-row { display: flex; align-items: center; gap: 0; padding: 0; overflow: hidden; border-radius: 14px !important; }
+.job-color-bar { width: 4px; align-self: stretch; flex-shrink: 0; }
+.job-info { flex: 1; padding: 18px 20px; }
+.job-info h4 { font-family: 'Garamond', 'EB Garamond', Georgia, serif; font-size: 1rem; font-weight: 700; color: var(--text-primary); margin: 0 0 6px; }
+.job-meta { display: flex; gap: 6px; font-size: 0.78rem; color: var(--text-muted); }
+.job-apply-btn { margin: auto 20px; padding: 8px 18px; border-radius: 8px; border: 1px solid; font-size: 0.82rem; font-weight: 600; text-decoration: none; white-space: nowrap; transition: all 0.2s; background: transparent; }
+.job-apply-btn:hover { background: var(--bg-glass); }
+
+@media (max-width: 768px) { .perks-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 480px) { .perks-grid { grid-template-columns: 1fr; } }

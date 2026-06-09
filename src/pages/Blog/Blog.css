@@ -1,0 +1,27 @@
+.blog-page { background: var(--bg-primary); }
+.blog-hero { position: relative; padding: 140px 0 80px; background: var(--bg-secondary); overflow: hidden; }
+.blog-hero-bg { position: absolute; inset: 0; background-image: linear-gradient(var(--border-color) 1px, transparent 1px), linear-gradient(90deg, var(--border-color) 1px, transparent 1px); background-size: 50px 50px; opacity: 0.5; }
+.blog-hero-content { position: relative; z-index: 1; max-width: 700px; display: flex; flex-direction: column; gap: 20px; }
+.blog-hero-content h1 { font-size: clamp(3rem, 6vw, 5rem); font-weight: 900; line-height: 1.05; }
+.blog-hero-content p { font-size: 1.05rem; color: var(--text-secondary); line-height: 1.7; }
+
+.blog-categories { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 40px; }
+.blog-cat-btn { padding: 7px 18px; border-radius: 50px; font-family: 'Garamond', 'EB Garamond', Georgia, serif; font-size: 0.82rem; font-weight: 600; cursor: pointer; background: var(--bg-glass); border: 1px solid var(--border-color); color: var(--text-secondary); transition: all 0.2s; }
+.blog-cat-btn:hover, .blog-cat-btn.active { background: var(--gradient-card); border-color: var(--border-accent); color: var(--accent-primary); }
+
+.blog-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+.blog-grid .reveal:first-child { grid-column: span 2; }
+
+.blog-card { display: flex; flex-direction: column; overflow: hidden; }
+.blog-card-img { position: relative; height: 180px; overflow: hidden; }
+.blog-card.large .blog-card-img { height: 220px; }
+.blog-card-tag { position: absolute; top: 12px; left: 12px; padding: 4px 10px; border-radius: 50px; font-size: 0.68rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.07em; border: 1px solid; }
+.blog-card-body { padding: 20px; display: flex; flex-direction: column; gap: 10px; flex: 1; }
+.blog-card-meta { display: flex; gap: 6px; font-size: 0.72rem; color: var(--text-muted); }
+.blog-card-body h3 { font-family: 'Garamond', 'EB Garamond', Georgia, serif; font-size: 1rem; font-weight: 700; color: var(--text-primary); line-height: 1.4; margin: 0; }
+.blog-card.large .blog-card-body h3 { font-size: 1.15rem; }
+.blog-card-body p { font-size: 0.82rem; color: var(--text-secondary); line-height: 1.6; margin: 0; flex: 1; }
+.blog-read-link { font-size: 0.82rem; font-weight: 600; text-decoration: none; margin-top: auto; }
+
+@media (max-width: 900px) { .blog-grid { grid-template-columns: repeat(2, 1fr); } .blog-grid .reveal:first-child { grid-column: span 1; } }
+@media (max-width: 600px) { .blog-grid { grid-template-columns: 1fr; } }

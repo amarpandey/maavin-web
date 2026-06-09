@@ -1,0 +1,110 @@
+.pricing-page { background: var(--bg-primary); }
+
+.pricing-hero {
+  position: relative; padding: 140px 0 80px;
+  background: var(--bg-secondary); overflow: hidden;
+}
+.pricing-hero-bg {
+  position: absolute; inset: 0;
+  background-image: linear-gradient(var(--border-color) 1px, transparent 1px), linear-gradient(90deg, var(--border-color) 1px, transparent 1px);
+  background-size: 50px 50px; opacity: 0.5;
+}
+.pricing-hero-content {
+  position: relative; z-index: 1;
+  max-width: 700px; display: flex; flex-direction: column; gap: 20px; text-align: center; margin: 0 auto;
+}
+.pricing-hero-content h1 { font-size: clamp(2.8rem, 5vw, 4.5rem); font-weight: 900; line-height: 1.05; }
+.pricing-hero-content p { font-size: 1.05rem; color: var(--text-secondary); }
+
+/* Controls */
+.pricing-controls {
+  background: var(--bg-card);
+  border-bottom: 1px solid var(--border-color);
+  border-top: 1px solid var(--border-color);
+  padding: 16px 0;
+  position: sticky;
+  top: 84px;
+  z-index: 10;
+  backdrop-filter: blur(20px);
+}
+.pricing-controls-inner {
+  display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 12px;
+}
+
+.product-tabs {
+  display: flex; gap: 8px;
+}
+.product-tab {
+  padding: 8px 20px; border-radius: 50px;
+  font-family: 'Garamond', 'EB Garamond', Georgia, serif;
+  font-size: 0.875rem; font-weight: 600; cursor: pointer;
+  background: var(--bg-glass); border: 1px solid var(--border-color);
+  color: var(--text-secondary); transition: all 0.2s;
+}
+.product-tab:hover { color: var(--text-primary); border-color: var(--tab-color); }
+.product-tab.active {
+  background: rgba(0,0,0,0.2);
+  border-color: var(--tab-color);
+  color: var(--tab-color);
+  box-shadow: 0 0 12px rgba(0,0,0,0.1);
+}
+
+.billing-toggle {
+  display: flex; gap: 0;
+  background: var(--bg-glass); border: 1px solid var(--border-color); border-radius: 10px; overflow: hidden;
+}
+.billing-toggle button {
+  padding: 7px 16px; font-family: inherit; font-size: 0.82rem; font-weight: 600;
+  cursor: pointer; background: none; border: none; color: var(--text-secondary); display: flex; align-items: center; gap: 6px;
+  transition: all 0.2s;
+}
+.billing-toggle button.active { background: var(--gradient-accent); color: white; }
+.save-badge { padding: 2px 7px; background: rgba(34,197,94,0.2); color: #22c55e; border-radius: 50px; font-size: 0.65rem; }
+
+/* Plans */
+.plans-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+
+.plan-card {
+  padding: 32px; display: flex; flex-direction: column; gap: 20px;
+  position: relative;
+}
+.plan-highlighted {
+  border-color: var(--plan-color, var(--border-accent)) !important;
+  box-shadow: 0 0 0 1px var(--plan-color, var(--border-accent)), 0 20px 60px var(--accent-glow) !important;
+}
+.plan-badge {
+  position: absolute; top: -12px; left: 50%; transform: translateX(-50%);
+  padding: 4px 16px; background: var(--gradient-accent); color: white;
+  border-radius: 50px; font-size: 0.7rem; font-weight: 700; white-space: nowrap;
+}
+.plan-header { display: flex; flex-direction: column; gap: 4px; }
+.plan-header h3 { font-size: 1.2rem; font-weight: 800; color: var(--text-primary); margin: 0; }
+.plan-header p { font-size: 0.82rem; color: var(--text-muted); margin: 0; }
+
+.plan-price { display: flex; align-items: baseline; gap: 4px; padding: 8px 0; border-top: 1px solid var(--border-color); border-bottom: 1px solid var(--border-color); }
+.plan-price-val { font-family: 'Garamond', 'EB Garamond', Georgia, serif; font-size: 2.2rem; font-weight: 800; color: var(--plan-color, var(--accent-primary)); }
+.plan-price-per { font-size: 0.78rem; color: var(--text-muted); }
+
+.plan-features { list-style: none; display: flex; flex-direction: column; gap: 10px; flex: 1; }
+.plan-features li { display: flex; align-items: center; gap: 10px; font-size: 0.875rem; color: var(--text-secondary); }
+
+/* FAQ */
+.pricing-faq { background: var(--bg-secondary); }
+.faq-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
+.faq-card { padding: 24px; display: flex; flex-direction: column; gap: 10px; }
+.faq-card h4 { font-family: 'Garamond', 'EB Garamond', Georgia, serif; font-size: 0.95rem; font-weight: 700; color: var(--text-primary); margin: 0; }
+.faq-card p { font-size: 0.85rem; color: var(--text-secondary); line-height: 1.6; margin: 0; }
+
+.pricing-cta {
+  text-align: center; padding: 70px 40px;
+  display: flex; flex-direction: column; align-items: center; gap: 20px;
+}
+.pricing-cta h2 { font-size: 2.2rem; font-weight: 800; }
+.pricing-cta p { color: var(--text-secondary); font-size: 1rem; }
+.cta-actions { display: flex; gap: 12px; flex-wrap: wrap; justify-content: center; }
+
+@media (max-width: 900px) {
+  .plans-grid { grid-template-columns: 1fr; max-width: 440px; margin: 0 auto; }
+  .faq-grid { grid-template-columns: 1fr; }
+  .pricing-controls-inner { justify-content: center; }
+}

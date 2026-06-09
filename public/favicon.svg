@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="100" y2="100" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#7c3aed"/>
+      <stop offset="100%" stop-color="#06b6d4"/>
+    </linearGradient>
+  </defs>
+  <!-- Hex backdrop -->
+  <polygon points="50,4 90,27 90,73 50,96 10,73 10,27" fill="url(#g)" fill-opacity="0.15" stroke="url(#g)" stroke-width="2"/>
+  <!-- M stroke -->
+  <polyline points="20,76 20,28 50,54 80,28 80,76" fill="none" stroke="url(#g)" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Accent nodes -->
+  <circle cx="20" cy="28" r="7" fill="#7c3aed"/>
+  <circle cx="80" cy="28" r="7" fill="#06b6d4"/>
+  <circle cx="50" cy="54" r="4.5" fill="#7c3aed" opacity="0.7"/>
+</svg>
